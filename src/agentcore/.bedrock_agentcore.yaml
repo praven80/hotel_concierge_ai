@@ -1,0 +1,48 @@
+default_agent: hotel_concierge_agent
+agents:
+  hotel_concierge_agent:
+    name: hotel_concierge_agent
+    entrypoint: nova_realtime_agentcore.py
+    deployment_type: container
+    runtime_type: null
+    platform: linux/arm64
+    container_runtime: docker
+    source_path: null
+    aws:
+      execution_role: arn:aws:iam::490266336658:role/AmazonBedrockAgentCoreSDKRuntime-us-east-1-0b7df30be4
+      execution_role_auto_create: false
+      account: '490266336658'
+      region: us-east-1
+      ecr_repository: 490266336658.dkr.ecr.us-east-1.amazonaws.com/bedrock-agentcore-hotel_concierge_agent
+      ecr_auto_create: false
+      s3_path: null
+      s3_auto_create: true
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: hotel_concierge_agent-Y0Tmn2BlqQ
+      agent_arn: arn:aws:bedrock-agentcore:us-east-1:490266336658:runtime/hotel_concierge_agent-Y0Tmn2BlqQ
+      agent_session_id: null
+    codebuild:
+      project_name: bedrock-agentcore-hotel_concierge_agent-builder
+      execution_role: arn:aws:iam::490266336658:role/AmazonBedrockAgentCoreSDKCodeBuild-us-east-1-0b7df30be4
+      source_bucket: bedrock-agentcore-codebuild-sources-490266336658-us-east-1
+    memory:
+      mode: STM_AND_LTM
+      memory_id: hotel_concierge_agent_mem-f1wWzz85KD
+      memory_arn: arn:aws:bedrock-agentcore:us-east-1:490266336658:memory/hotel_concierge_agent_mem-f1wWzz85KD
+      memory_name: hotel_concierge_agent_mem
+      event_expiry_days: 30
+      first_invoke_memory_check_done: true
+      was_created_by_toolkit: true
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null

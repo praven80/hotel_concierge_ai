@@ -1,0 +1,7 @@
+bedrock-agentcore-starter-toolkit>=0.1.21
+livekit
+livekit-agents
+livekit-plugins-aws[realtime]
+boto3
+python-dotenv
+requests

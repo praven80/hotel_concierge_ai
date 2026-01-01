@@ -1,0 +1,7 @@
+{
+  "gateway_id": "hotel-concierge-gateway-ijmcz1ndwe",
+  "gateway_arn": "arn:aws:bedrock-agentcore:us-east-1:490266336658:gateway/hotel-concierge-gateway-ijmcz1ndwe",
+  "gateway_url": "https://hotel-concierge-gateway-ijmcz1ndwe.gateway.bedrock-agentcore.us-east-1.amazonaws.com/mcp",
+  "region": "us-east-1",
+  "account_id": "490266336658"
+}

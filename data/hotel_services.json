@@ -1,0 +1,46 @@
+[
+  {
+    "id": "dining",
+    "name": "Dining Recommendations",
+    "description": "Restaurant suggestions and reservations",
+    "topics": [
+      "What type of cuisine are you interested in trying during your stay?",
+      "Do you have any dietary restrictions or preferences I should know about?",
+      "Would you prefer fine dining or casual restaurants?",
+      "Are you looking for restaurants within the hotel or nearby attractions?"
+    ]
+  },
+  {
+    "id": "activities",
+    "name": "Activities & Attractions",
+    "description": "Local attractions and entertainment",
+    "topics": [
+      "What kind of activities interest you - cultural, adventure, or relaxation?",
+      "Are you traveling with family, as a couple, or solo?",
+      "How far are you willing to travel from the hotel?",
+      "Do you prefer indoor or outdoor activities?"
+    ]
+  },
+  {
+    "id": "transportation",
+    "name": "Transportation Services",
+    "description": "Getting around the city",
+    "topics": [
+      "Will you need airport transportation during your stay?",
+      "Are you interested in car rental or prefer ride services?",
+      "Would you like recommendations for public transportation?",
+      "Do you need directions to any specific locations?"
+    ]
+  },
+  {
+    "id": "spa_wellness",
+    "name": "Spa & Wellness",
+    "description": "Relaxation and wellness services",
+    "topics": [
+      "Are you interested in spa treatments during your stay?",
+      "What type of wellness activities do you enjoy - yoga, fitness, meditation?",
+      "Would you like to book any spa services in advance?",
+      "Are you interested in our hotel's fitness facilities?"
+    ]
+  }
+]

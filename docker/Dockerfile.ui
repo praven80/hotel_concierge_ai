@@ -1,0 +1,15 @@
+FROM node:18-alpine
+
+WORKDIR /app
+
+COPY src/ui/package.json ./
+RUN npm install
+
+COPY src/ui/public ./public
+RUN mkdir -p src
+COPY src/ui/*.js ./src/
+COPY src/ui/*.css ./src/
+
+EXPOSE 3000
+
+CMD ["npm", "start"]
